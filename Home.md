@@ -1,0 +1,1 @@
+This is the home page that I just created to think about having a wiki site for my work log and thoughts.  I don't know how feasible it is to maintain.  But that is really encouraging to have a free thinking site.
