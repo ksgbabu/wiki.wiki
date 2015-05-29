@@ -1,3 +1,3 @@
-A new shopping cart
+[Shopping cart application](shopping cart application)
 
 Carpooling App
