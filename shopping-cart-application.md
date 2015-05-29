@@ -1,0 +1,1 @@
+Shopping cart application home page
